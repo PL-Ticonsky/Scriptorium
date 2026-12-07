@@ -1,5 +1,7 @@
 # Scriptorium · Notes API
 
+**Español** · [English](README.en.md) · [简体中文](README.zh-Hans.md)
+
 Un cuaderno digital inspirado en los manuscritos medievales. Escribe sobre pergamino, vuelve a tus ideas con una búsqueda y organiza tus notas en un archivo de fácil consulta. La interfaz en español se conecta a una API REST construida con FastAPI y PostgreSQL.
 
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-725137?logo=python&logoColor=white)](https://www.python.org/)
